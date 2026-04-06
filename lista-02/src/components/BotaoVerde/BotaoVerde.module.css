@@ -1,0 +1,14 @@
+.botao {
+  background-color: darkgreen;
+  color: white;
+  border-radius: 10px;
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  background-color: green;
+}
